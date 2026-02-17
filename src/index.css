@@ -1,0 +1,79 @@
+/* ── Resets ─────────────────────────────────────────────────────────────────── */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+  margin: 0;
+  padding: 0;
+  height: 100%;
+  font-family: 'Inter', system-ui, -apple-system, sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* ── ReactFlow global tweaks ─────────────────────────────────────────────────── */
+
+/* Hide the ReactFlow attribution watermark */
+.react-flow__attribution {
+  display: none;
+}
+
+/* Node cursor */
+.react-flow__node {
+  cursor: default;
+}
+
+/* Make edge selection area wider */
+.react-flow__edge-interaction {
+  stroke-width: 20;
+}
+
+/* Controls button rounding */
+.react-flow__controls {
+  border-radius: 8px;
+  overflow: hidden;
+}
+.react-flow__controls-button {
+  border-radius: 0 !important;
+  border-bottom: 1px solid #f1f5f9 !important;
+}
+.react-flow__controls-button:last-child {
+  border-bottom: none !important;
+}
+.react-flow__controls-button svg {
+  max-width: 14px;
+  max-height: 14px;
+}
+
+/* Smooth handle hover */
+.react-flow__handle {
+  transition: box-shadow 0.1s ease;
+}
+.react-flow__handle:hover {
+  box-shadow: 0 0 0 4px rgba(59, 130, 246, 0.25);
+}
+
+/* Edge label container needs pointer-events */
+.react-flow__edgelabel-renderer {
+  pointer-events: none;
+}
+
+/* Scrollbar */
+::-webkit-scrollbar {
+  width: 5px;
+  height: 5px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: #cbd5e1;
+  border-radius: 3px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #94a3b8;
+}
